@@ -1,0 +1,8 @@
+Nonogram solver entry for make.fun's "Build the best nonogram solver,
+2 December 2026" bounty.
+
+The exact line solver (DP over placements, line solving to a fixed point) is
+derived from make.fun's baseline line-guess 1.0.0 (MIT, Copyright (c) 2026
+make.fun; see LICENSE), itself derived in part from nonogram-solver 2.0.0 by
+Thomas Rosenau (Apache-2.0, https://github.com/thomasr/nonogram-solver).
+The belief-propagation decimation, probing, and DFS search are original work.
